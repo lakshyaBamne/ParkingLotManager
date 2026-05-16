@@ -1,0 +1,8 @@
+# File extensions to ignore
+*.exe
+*.x
+*.log
+
+# Directories to ignore
+.vscode/
+__pycache__/
